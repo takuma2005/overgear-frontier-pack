@@ -1,14 +1,14 @@
 {
   "packName": "OVERGEAR FRONTIER",
-  "packVersion": "0.3.8",
+  "packVersion": "0.3.9",
   "minecraftVersion": "1.21.4",
   "modLoader": "fabric",
   "fabricLoaderVersion": "0.16.10",
   "serverAddress": "localhost:25565",
   "baseDownloadUrl": "https://raw.githubusercontent.com/takuma2005/overgear-frontier-pack/main/files",
   "announcement": {
-    "title": "全24種カスタムアイテム 完全3Dモデル統一（v0.3.8）",
-    "message": "インゴット・剛剣・魔導ツルハシ・重装胸当て・霊薬・巻物・小切手・鉱石・魔力燃料・封印袋を含む全24種のカスタムアイテムを、Minecraftの世界観に馴染む統一テイストの発光3Dモデルへ刷新しました！",
+    "title": "魔術師『2スロット魔導杖＆魔術体系』＆スキルツリー2次・3次段階解放（v0.3.9）",
+    "message": "魔術師専用の3D魔導杖4種と魔術8種（スキルツリー解放クラフト4種＋魔術師限定レアドロップ4種）を追加！杖の2スロットを左クリック／しゃがみ左クリックで使い分け可能になり、職業スキルツリーに2次転職後・3次転職後の解放エリアを新設しました！",
     "updatedAt": "2026-12-04"
   },
   "managedDirectories": [
