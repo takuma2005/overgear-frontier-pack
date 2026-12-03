@@ -7,8 +7,8 @@
   "serverAddress": "localhost:25565",
   "baseDownloadUrl": "https://raw.githubusercontent.com/takuma2005/overgear-frontier-pack/main/files",
   "announcement": {
-    "title": "快適・金策スキル統合20ノード共通ツリー（v0.3.7）",
-    "message": "バッグ拡張・採掘効率・移動快適・拠点収益の快適金策スキルを8ノードへ分割し、レシピ解放ツリー（家Lv.1〜Lv.5）の合間へ組み込んだ4列×5段の完全一体ツリーへ進化させました！",
+    "title": "カスタムアイテム全24種 ハイクオリティ刷新（v0.3.7）",
+    "message": "2Dアイテム13種を64×64高精細RPGアート＆発光シマーアニメへ刷新し、3Dモデル11種を64×64描き込みアトラス＋発光仕様(light_emission:15)＋多段精密造形へ大幅クオリティアップしました！",
     "updatedAt": "2026-12-04"
   },
   "managedDirectories": [
