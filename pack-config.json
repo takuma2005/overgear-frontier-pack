@@ -1,14 +1,14 @@
 {
   "packName": "OVERGEAR FRONTIER",
-  "packVersion": "0.3.7",
+  "packVersion": "0.3.8",
   "minecraftVersion": "1.21.4",
   "modLoader": "fabric",
   "fabricLoaderVersion": "0.16.10",
   "serverAddress": "localhost:25565",
   "baseDownloadUrl": "https://raw.githubusercontent.com/takuma2005/overgear-frontier-pack/main/files",
   "announcement": {
-    "title": "カスタムアイテム全24種 ハイクオリティ刷新（v0.3.7）",
-    "message": "2Dアイテム13種を64×64高精細RPGアート＆発光シマーアニメへ刷新し、3Dモデル11種を64×64描き込みアトラス＋発光仕様(light_emission:15)＋多段精密造形へ大幅クオリティアップしました！",
+    "title": "全24種カスタムアイテム 完全3Dモデル統一（v0.3.8）",
+    "message": "インゴット・剛剣・魔導ツルハシ・重装胸当て・霊薬・巻物・小切手・鉱石・魔力燃料・封印袋を含む全24種のカスタムアイテムを、Minecraftの世界観に馴染む統一テイストの発光3Dモデルへ刷新しました！",
     "updatedAt": "2026-12-04"
   },
   "managedDirectories": [
