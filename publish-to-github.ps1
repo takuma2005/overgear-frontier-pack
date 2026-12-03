@@ -27,26 +27,42 @@ try {
         & $syncRpScript
     }
 
-    # 2. manifest.json の再生成
-    Write-Host "[2/4] manifest.json を生成しています..." -ForegroundColor Cyan
-    & $buildManifestScript
+    $config = Get-Content -Path (Join-Path $scriptDir "pack-config.json") -Raw -Encoding UTF8 | ConvertFrom-Json
+    if ([string]::IsNullOrWhiteSpace($Message)) {
+        $timestamp = (Get-Date).ToString("yyyy-MM-dd HH:mm")
+        $Message = "Update client pack v$($config.packVersion) ($timestamp)"
+    }
 
-    # 3. Git コミット & GitHub へ push
-    Write-Host "[3/4] GitHub 配信リポジトリへ公開しています..." -ForegroundColor Cyan
+    # 2. 先に配布実体（files / pack-config.json 等）をコミットして不変コミットSHAを確定させる
+    #    ※ manifest.json の URL に /main/ ではなくコミットSHAを埋め込むことで、
+    #      GitHub Raw CDN のキャッシュズレによる SHA-256 不一致エラーを恒久的に防止する
+    Write-Host "[2/4] 配布アセットをコミットし不変コミットSHAを確定しています..." -ForegroundColor Cyan
     git add -A
+    git reset -- manifest.json 2>$null | Out-Null
 
-    $status = git status --porcelain
-    if ([string]::IsNullOrWhiteSpace($status)) {
-        Write-Host "[OK] 変更はありません。GitHub 上の配信内容はすでに最新です。" -ForegroundColor Green
-    } else {
-        if ([string]::IsNullOrWhiteSpace($Message)) {
-            $config = Get-Content -Path (Join-Path $scriptDir "pack-config.json") -Raw -Encoding UTF8 | ConvertFrom-Json
-            $timestamp = (Get-Date).ToString("yyyy-MM-dd HH:mm")
-            $Message = "Update client pack v$($config.packVersion) ($timestamp)"
-        }
-
+    $assetStatus = git diff --cached --name-only
+    if (-not [string]::IsNullOrWhiteSpace($assetStatus)) {
         git commit -m $Message
+    }
+
+    $filesCommitSha = (git rev-parse HEAD).Trim()
+    $immutableBaseUrl = ($config.baseDownloadUrl -replace '/main/files/?$', "/$filesCommitSha/files")
+
+    # 3. 不変コミットSHA付きURLで manifest.json を生成し、GitHub へ push
+    Write-Host "[3/4] 不変URL付き manifest.json を生成して GitHub へ公開しています..." -ForegroundColor Cyan
+    & $buildManifestScript -BaseUrlOverride $immutableBaseUrl
+
+    git add manifest.json
+    $manifestDiff = git diff --cached --name-only
+    if (-not [string]::IsNullOrWhiteSpace($manifestDiff)) {
+        git commit -m "Update manifest v$($config.packVersion) -> $filesCommitSha"
+    }
+
+    $ahead = (git rev-list --count "origin/main..HEAD" 2>$null)
+    if ($ahead -and [int]$ahead -gt 0) {
         git push origin main
+    } else {
+        Write-Host "[OK] 変更はありません。GitHub 上の配信内容はすでに最新です。" -ForegroundColor Green
     }
 
     # 4. サーバー側 server.properties の強制リソースパック設定を最新コミット＆SHA-1へ自動同期
