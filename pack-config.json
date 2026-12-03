@@ -7,8 +7,8 @@
   "serverAddress": "localhost:25565",
   "baseDownloadUrl": "https://raw.githubusercontent.com/takuma2005/overgear-frontier-pack/main/files",
   "announcement": {
-    "title": "共通ツリー統一＆特殊作業台オリジナルUI（v0.3.6）",
-    "message": "共通スキルタブで快適・金策スキルと家Lv連動レシピ解放を1枚のツリーに統一！さらに特殊作業台（/craft・設置ブロック）も専用オリジナルUI化しました。",
+    "title": "全カスタムアイテム テクスチャ＆3Dモデル・エフェクト実装（v0.3.6）",
+    "message": "素材・霊薬・小切手・鉱石・魔力燃料・保護石・奇書・討伐証・星砕きの大剣など全24種のカスタムアイテムに専用テクスチャ＆レアリティ別3Dモデル・エフェクトを追加しました！",
     "updatedAt": "2026-12-04"
   },
   "managedDirectories": [
