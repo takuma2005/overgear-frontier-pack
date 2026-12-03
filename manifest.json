@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "OVERGEAR FRONTIER",
   "packVersion": "0.3.4",
-  "generatedAt": "2026-12-04T00:07:57+09:00",
+  "generatedAt": "2026-12-04T00:10:45+09:00",
   "minecraftVersion": "1.21.4",
   "modLoader": "fabric",
   "fabricLoaderVersion": "0.16.10",
@@ -97,8 +97,8 @@
     {
       "path": "mods/overgear-client-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/takuma2005/overgear-frontier-pack/main/files/mods/overgear-client-1.0.0.jar",
-      "sha256": "90c0b0535dedc5f7edb3d2eb9f593611bcb74d0f7093bb2db4de8497dcad615e",
-      "size": 122672,
+      "sha256": "df698c626fe8d2704d7cdfd32120de02b62af2e10d1ff762e90f55a317fc4791",
+      "size": 131012,
       "preserveIfExists": false
     },
     {
