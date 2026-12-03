@@ -1,9 +1,10 @@
 ﻿<#
 .SYNOPSIS
-    client-pack/files 内の全ファイルをスキャンし、SHA-256 ハッシュ付きの manifest.json を生成します。
+    client-pack/files 内の配信対象ファイルをスキャンし、SHA-256 ハッシュ付きの manifest.json を生成します。
 .DESCRIPTION
     運営者が MOD や設定ファイルを追加・更新・削除したあとにこのスクリプトを実行し、
     GitHub へ push するだけで全参加者のランチャーに最新環境が自動同期されます。
+    ※ resourcepacks/OvergearPack/（ソースフォルダ）は OvergearPack.zip に統合されるため配信対象から除外します。
 #>
 
 param(
@@ -21,7 +22,6 @@ if (-not (Test-Path $configPath)) {
     throw "pack-config.json が見つかりません: $configPath"
 }
 
-# 配布ファイル用ディレクトリが存在しない場合は作成
 if (-not (Test-Path $filesDir)) {
     New-Item -ItemType Directory -Path $filesDir -Force | Out-Null
 }
@@ -37,9 +37,18 @@ if ($config.preserveIfExists) {
     }
 }
 
-$fileEntries = @()
+# 配信対象ファイルの収集（ソース展開フォルダ resourcepacks/OvergearPack/ や管理用ファイルは除外）
 $allFiles = Get-ChildItem -Path $filesDir -File -Recurse | Where-Object {
-    $_.Name -ne ".gitkeep" -and $_.Name -ne "README.txt"
+    if ($_.Name -eq ".gitkeep" -or $_.Name -eq "README.txt" -or $_.Name -eq ".DS_Store" -or $_.Name -eq "Thumbs.db") {
+        return $false
+    }
+    $rel = $_.FullName.Substring($filesDir.Length).TrimStart('\', '/').Replace('\', '/')
+    if ($rel.StartsWith("resourcepacks/OvergearPack/", [System.StringComparison]::OrdinalIgnoreCase)) {
+        return $false
+    }
+    return $true
+} | Sort-Object {
+    $_.FullName.Substring($filesDir.Length).TrimStart('\', '/').Replace('\', '/')
 }
 
 function Get-Sha256Hex([string]$FilePath) {
@@ -59,9 +68,13 @@ function Get-Sha256Hex([string]$FilePath) {
     }
 }
 
+$fileEntries = @()
+[long]$totalBytes = 0
+
 foreach ($file in $allFiles) {
     $relativePath = $file.FullName.Substring($filesDir.Length).TrimStart('\', '/').Replace('\', '/')
     $hash = Get-Sha256Hex -FilePath $file.FullName
+    $totalBytes += [long]$file.Length
 
     # URL パスセグメントごとにエスケープして安全なダウンロードURLを構築
     $encodedSegments = ($relativePath -split '/') | ForEach-Object { [System.Uri]::EscapeDataString($_) }
@@ -90,9 +103,10 @@ $manifest = [ordered]@{
     files               = @($fileEntries)
 }
 
-$json = $manifest | ConvertTo-Json -Depth 10
+$json = $manifest | ConvertTo-Json -Depth 10 -Compress
 [System.IO.File]::WriteAllText($manifestPath, $json, [System.Text.UTF8Encoding]::new($false))
 
-Write-Host "[OK] manifest.json を生成しました ($($fileEntries.Count) ファイル)" -ForegroundColor Green
-Write-Host "     出力先: $manifestPath"
+$totalMb = [math]::Round($totalBytes / 1MB, 2)
+Write-Host "[OK] manifest.json を生成しました ($($fileEntries.Count) ファイル / 合計 ${totalMb} MB)" -ForegroundColor Green
+Write-Host "     出力先: $manifestPath ($((Get-Item $manifestPath).Length) bytes)"
 Write-Host "     配信元: $baseUrl"
