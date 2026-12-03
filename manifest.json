@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "packName": "OVERGEAR FRONTIER",
-  "packVersion": "0.3.4",
-  "generatedAt": "2026-12-04T00:10:45+09:00",
+  "packVersion": "0.3.5",
+  "generatedAt": "2026-12-04T00:11:41+09:00",
   "minecraftVersion": "1.21.4",
   "modLoader": "fabric",
   "fabricLoaderVersion": "0.16.10",
   "serverAddress": "localhost:25565",
   "announcement": {
-    "title": "運営コントロールパネル独自UI追加（v0.3.4）",
-    "message": "運営管理者向けの独自UI（サーバー管理・プレイヤー管理・テスト配布・章/イベント制御）を追加しました（F8キーまたは /ogpanel で起動）。",
+    "title": "家Lv連動レシピ解放ツリー＆特殊作業台（v0.3.5）",
+    "message": "共通スキルに『レシピ解放ツリー』を統合！マイ拠点（家）のレベルに応じて解放できるレシピが段階拡張され、解放済みレシピは特殊作業台（設置ブロックまたは /craft）で製作できます。",
     "updatedAt": "2026-12-04"
   },
   "managedDirectories": [
