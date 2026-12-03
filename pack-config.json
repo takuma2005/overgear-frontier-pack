@@ -1,14 +1,14 @@
 {
   "packName": "OVERGEAR FRONTIER",
-  "packVersion": "0.3.10",
+  "packVersion": "0.3.11",
   "minecraftVersion": "1.21.4",
   "modLoader": "fabric",
   "fabricLoaderVersion": "0.16.10",
   "serverAddress": "localhost:25565",
   "baseDownloadUrl": "https://raw.githubusercontent.com/takuma2005/overgear-frontier-pack/main/files",
   "announcement": {
-    "title": "モブ＆宝箱ドロップ『売却用トレジャー全30種』実装（v0.3.10）",
-    "message": "敵モブ討伐やダンジョン・遺跡の宝箱からドロップする3D換金トレジャーを全30種（コモン10・レア8・エピック6・レジェンダリー4・ミシック2）追加しました！すべて専用3Dモデル＆アニメーションテクスチャ付きで、村の買取商で高額売却できます！",
+    "title": "職業システム大幅拡張・奇書3種専用3Dモデル＆転職演出実装（v0.3.11）",
+    "message": "『分岐転生の書(25万G)』『転生の秘宝(50万G)』の転職ショップ、系統変更時の職業スキルポイント自動返還、伝説職の転職不可ロック、装備のLv・職業制限システム、奇書3種固有の3Dモデル＆シネマティック転職演出・サーバー全体アナウンスを実装しました！",
     "updatedAt": "2026-12-04"
   },
   "managedDirectories": [
