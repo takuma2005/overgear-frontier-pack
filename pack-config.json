@@ -1,14 +1,14 @@
 {
   "packName": "OVERGEAR FRONTIER",
-  "packVersion": "0.3.13",
+  "packVersion": "0.3.14",
   "minecraftVersion": "1.21.4",
   "modLoader": "fabric",
   "fabricLoaderVersion": "0.16.10",
   "serverAddress": "localhost:25565",
   "baseDownloadUrl": "https://raw.githubusercontent.com/takuma2005/overgear-frontier-pack/main/files",
   "announcement": {
-    "title": "3D弓3種＆3Dクロスボウ2種（引き絞りアニメーション＆射撃演出付）実装（v0.3.13）",
-    "message": "『疾風の狩猟弓』『星詠みの蒼弓』『神機弓・天輪』および『連装の鋼弩』『神機弩・天輪』のハイクオリティ3Dモデル（引き絞り3段階・装填・発光アニメーション対応）と射撃リング＆矢トレイル演出を追加しました！通常の弓・クロスボウにも3Dモデルが自動適用され、強化等級に応じて上位モデルへ進化します。",
+    "title": "3D弓の1人称引き絞り角度を最適化（v0.3.14）",
+    "message": "『疾風の狩猟弓』『星詠みの蒼弓』『神機弓・天輪』の1人称視点で弓を引いた際に下向きになっていた表示角度を補正し、正面照準方向へ真っ直ぐ構えるように改善しました！",
     "updatedAt": "2026-12-04"
   },
   "managedDirectories": [
