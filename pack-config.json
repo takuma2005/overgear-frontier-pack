@@ -1,14 +1,14 @@
 {
   "packName": "OVERGEAR FRONTIER",
-  "packVersion": "0.3.9",
+  "packVersion": "0.3.10",
   "minecraftVersion": "1.21.4",
   "modLoader": "fabric",
   "fabricLoaderVersion": "0.16.10",
   "serverAddress": "localhost:25565",
   "baseDownloadUrl": "https://raw.githubusercontent.com/takuma2005/overgear-frontier-pack/main/files",
   "announcement": {
-    "title": "魔術師『2スロット魔導杖＆魔術体系』＆スキルツリー2次・3次段階解放（v0.3.9）",
-    "message": "魔術師専用の3D魔導杖4種と魔術8種（スキルツリー解放クラフト4種＋魔術師限定レアドロップ4種）を追加！杖の2スロットを左クリック／しゃがみ左クリックで使い分け可能になり、職業スキルツリーに2次転職後・3次転職後の解放エリアを新設しました！",
+    "title": "モブ＆宝箱ドロップ『売却用トレジャー全30種』実装（v0.3.10）",
+    "message": "敵モブ討伐やダンジョン・遺跡の宝箱からドロップする3D換金トレジャーを全30種（コモン10・レア8・エピック6・レジェンダリー4・ミシック2）追加しました！すべて専用3Dモデル＆アニメーションテクスチャ付きで、村の買取商で高額売却できます！",
     "updatedAt": "2026-12-04"
   },
   "managedDirectories": [
