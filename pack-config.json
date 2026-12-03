@@ -1,14 +1,14 @@
 {
   "packName": "OVERGEAR FRONTIER",
-  "packVersion": "0.3.2",
+  "packVersion": "0.3.3",
   "minecraftVersion": "1.21.4",
   "modLoader": "fabric",
   "fabricLoaderVersion": "0.16.10",
   "serverAddress": "localhost:25565",
   "baseDownloadUrl": "https://raw.githubusercontent.com/takuma2005/overgear-frontier-pack/main/files",
   "announcement": {
-    "title": "オリジナル職業UI＆高コントラスト配色（v0.3.2）",
-    "message": "職業・転職画面（/job）も専用オリジナルUI化＋職業詳細ページを追加！スキルツリーと共に視認性の高い配色へ改善し、伝説職は保持者本人のみ閲覧可能にしました。",
+    "title": "能力Pt・職業Pt分離＆職業ツリーG費用対応（v0.3.3）",
+    "message": "能力値ポイントと職業ポイントを分離し、職業スキルツリーの習得に職業ポイントとゴールド（G）の両方が必要になるよう調整しました。",
     "updatedAt": "2026-12-03"
   },
   "managedDirectories": [
