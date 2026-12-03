@@ -1,14 +1,14 @@
 {
   "packName": "OVERGEAR FRONTIER",
-  "packVersion": "0.2.0",
+  "packVersion": "0.3.0",
   "minecraftVersion": "1.21.4",
   "modLoader": "fabric",
   "fabricLoaderVersion": "0.16.10",
   "serverAddress": "localhost:25565",
   "baseDownloadUrl": "https://raw.githubusercontent.com/takuma2005/overgear-frontier-pack/main/files",
   "announcement": {
-    "title": "基本MODパック（v0.2.0）導入完了！",
-    "message": "同期して起動ボタンを押すだけで、Fabric 1.21.4・Simple Voice Chat・軽量化MOD・マップMOD一式が自動で揃います。",
+    "title": "オリジナル・スキルツリーUI（v0.3.0）追加！",
+    "message": "専用クライアントMOD（Overgear Frontier UI）を追加しました。Kキーまたは /skilltree で見やすいカード型オリジナルスキルツリー画面を開けます！",
     "updatedAt": "2026-12-03"
   },
   "managedDirectories": [
