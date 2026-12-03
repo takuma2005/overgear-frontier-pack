@@ -1,14 +1,14 @@
 {
   "packName": "OVERGEAR FRONTIER",
-  "packVersion": "0.3.1",
+  "packVersion": "0.3.2",
   "minecraftVersion": "1.21.4",
   "modLoader": "fabric",
   "fabricLoaderVersion": "0.16.10",
   "serverAddress": "localhost:25565",
   "baseDownloadUrl": "https://raw.githubusercontent.com/takuma2005/overgear-frontier-pack/main/files",
   "announcement": {
-    "title": "オリジナル・スキルツリーUI調整（v0.3.1）",
-    "message": "どのGUIスケール・画面サイズでも見切れたり重なったりしないよう、スキルツリーUIの自動リサイズ＆スクロール対応を改善しました。",
+    "title": "オリジナル職業UI＆高コントラスト配色（v0.3.2）",
+    "message": "職業・転職画面（/job）も専用オリジナルUI化＋職業詳細ページを追加！スキルツリーと共に視認性の高い配色へ改善し、伝説職は保持者本人のみ閲覧可能にしました。",
     "updatedAt": "2026-12-03"
   },
   "managedDirectories": [
