@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "packName": "OVERGEAR FRONTIER",
-  "packVersion": "0.3.5",
-  "generatedAt": "2026-12-04T00:11:41+09:00",
+  "packVersion": "0.3.6",
+  "generatedAt": "2026-12-04T00:23:58+09:00",
   "minecraftVersion": "1.21.4",
   "modLoader": "fabric",
   "fabricLoaderVersion": "0.16.10",
   "serverAddress": "localhost:25565",
   "announcement": {
-    "title": "家Lv連動レシピ解放ツリー＆特殊作業台（v0.3.5）",
-    "message": "共通スキルに『レシピ解放ツリー』を統合！マイ拠点（家）のレベルに応じて解放できるレシピが段階拡張され、解放済みレシピは特殊作業台（設置ブロックまたは /craft）で製作できます。",
+    "title": "共通ツリー統一＆特殊作業台オリジナルUI（v0.3.6）",
+    "message": "共通スキルタブで快適・金策スキルと家Lv連動レシピ解放を1枚のツリーに統一！さらに特殊作業台（/craft・設置ブロック）も専用オリジナルUI化しました。",
     "updatedAt": "2026-12-04"
   },
   "managedDirectories": [
@@ -97,8 +97,8 @@
     {
       "path": "mods/overgear-client-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/takuma2005/overgear-frontier-pack/main/files/mods/overgear-client-1.0.0.jar",
-      "sha256": "df698c626fe8d2704d7cdfd32120de02b62af2e10d1ff762e90f55a317fc4791",
-      "size": 131012,
+      "sha256": "62b165b2a1abac254e497e51e834471e2db9a80220ee17fe95034be06e15108c",
+      "size": 151029,
       "preserveIfExists": false
     },
     {
