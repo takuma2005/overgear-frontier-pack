@@ -1,14 +1,14 @@
 {
   "packName": "OVERGEAR FRONTIER",
-  "packVersion": "0.3.12",
+  "packVersion": "0.3.13",
   "minecraftVersion": "1.21.4",
   "modLoader": "fabric",
   "fabricLoaderVersion": "0.16.10",
   "serverAddress": "localhost:25565",
   "baseDownloadUrl": "https://raw.githubusercontent.com/takuma2005/overgear-frontier-pack/main/files",
   "announcement": {
-    "title": "未実装アイテム3Dモデル全網羅＆防具装着カスタムテクスチャ4種追加（v0.3.12）",
-    "message": "ブラインド闇ガチャ箱3種（黒・紫・深淵）、『煉獄黒鋼の大剣』『蒼晶の守護鎧』『深淵の秘宝（通常/神話）』の高品質3Dモデル＆アニメーションテクスチャ、さらに1.21.4防具装着時カスタムテクスチャ4種（守護者/EPIC/LEGENDARY/MYTHIC）を追加し、全カスタムアイテムのテクスチャを100%完備しました！",
+    "title": "装備時も本物の立体3D！カスタム3D防具レンダラー実装（v0.3.13）",
+    "message": "防具を装備しても3Dのまま！守護者・蒼晶の守護鎧・エピック・レジェンダリー・ミシック防具に、巨大立体ショルダー・発光炉心胸甲・王冠ホーン兜・背面回転歯車＆紅蓮翼/黄金聖翼/紫晶魔導環・立体ニーガード＆ウイングブーツをリアルタイム描画する3Dアーマーレンダラーを実装しました！",
     "updatedAt": "2026-12-04"
   },
   "managedDirectories": [
