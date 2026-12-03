@@ -1,14 +1,14 @@
 {
   "packName": "OVERGEAR FRONTIER",
-  "packVersion": "0.3.15",
+  "packVersion": "0.3.16",
   "minecraftVersion": "1.21.4",
   "modLoader": "fabric",
   "fabricLoaderVersion": "0.16.10",
   "serverAddress": "localhost:25565",
   "baseDownloadUrl": "https://raw.githubusercontent.com/takuma2005/overgear-frontier-pack/main/files",
   "announcement": {
-    "title": "3D装着防具を512px超繊細＆スタイリッシュ造形へ全面刷新（v0.3.15）",
-    "message": "全4シリーズ（守護者・エピック・レジェンダリー・ミシック）の装着時3D防具を、512x512専用UV彫金テクスチャ・極細発光スリット・薄刃多層シルエット・動的燕尾コートテール＆逆回転ハローへ全面刷新しました！",
+    "title": "3D弓の1人称引き絞り向きを実機rotationXYZ基準へ完全修正（v0.3.16）",
+    "message": "Minecraft 1.21.4実機のTransformation.apply (rotationXYZ) および HeldItemRenderer の弓姿勢回転に合わせて全3D弓の1人称待機・引き絞り角度を修正し、正面照準方向へ真っ直ぐ構えるようにしました！",
     "updatedAt": "2026-12-04"
   },
   "managedDirectories": [
