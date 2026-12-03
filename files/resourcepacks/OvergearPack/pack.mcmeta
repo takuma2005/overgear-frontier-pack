@@ -1,0 +1,19 @@
+{
+  "pack": {
+    "pack_format": 46,
+    "description": "§6OVERGEAR FRONTIER §7- 3D High-Quality Resource Pack",
+    "supported_formats": [34, 75]
+  },
+  "overlays": {
+    "entries": [
+      {
+        "formats": [22, 45],
+        "directory": "bettermodel_legacy"
+      },
+      {
+        "formats": [46, 99],
+        "directory": "bettermodel_modern"
+      }
+    ]
+  }
+}

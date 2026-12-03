@@ -1,0 +1,7 @@
+# ローカル検証用の配信サーバー・一時ファイルは GitHub へ公開しない
+start-local-cdn.ps1
+start-local-cdn.bat
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

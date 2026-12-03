@@ -1,0 +1,4 @@
+# OVERGEAR FRONTIER クライアント初期設定ファイル
+# このフォルダ (client-pack/files/) に mods/*.jar や resourcepacks/*.zip を配置し、
+# build-manifest.ps1 を実行すると manifest.json が自動更新されます。
+client_pack=OVERGEAR_FRONTIER
