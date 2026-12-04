@@ -7,8 +7,8 @@
   "serverAddress": "localhost:25565",
   "baseDownloadUrl": "https://raw.githubusercontent.com/takuma2005/overgear-frontier-pack/main/files",
   "announcement": {
-    "title": "魔導エンチャント台 独自UI＆家Lv制限・モブドロップ解放・G重ね掛け課金（v0.3.17）",
-    "message": "エンチャント台を右クリックで専用オリジナルUIが起動！家Lv.1〜Lv.6に応じた全24種エンチャント解放制限、モブドロップ固有3D刻印アイテムによる永続アンロック、経験値不要のゴールド決済＆重ね掛け高倍率システムを追加しました。",
+    "title": "全8種独立3D防具＆装着・手持ち完全一致化（v0.3.17）",
+    "message": "全8シリーズの3D防具を固有シルエット＆512pxテクスチャ・発光付きで完全差別化し、装着時と手持ち・インベントリ・ドロップ時の見た目を100%同一の立体3Dモデルへ統一しました！",
     "updatedAt": "2026-12-04"
   },
   "managedDirectories": [
