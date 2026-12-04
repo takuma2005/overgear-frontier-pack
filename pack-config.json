@@ -1,14 +1,14 @@
 {
   "packName": "OVERGEAR FRONTIER",
-  "packVersion": "0.3.16",
+  "packVersion": "0.3.17",
   "minecraftVersion": "1.21.4",
   "modLoader": "fabric",
   "fabricLoaderVersion": "0.16.10",
   "serverAddress": "localhost:25565",
   "baseDownloadUrl": "https://raw.githubusercontent.com/takuma2005/overgear-frontier-pack/main/files",
   "announcement": {
-    "title": "最新アップデート（v0.3.16）",
-    "message": "弓を構えたときの見た目を調整し、狙った方向へ真っ直ぐ構えられるようになりました！\n「プレイ」ボタンを押すと自動で最新バージョンに更新されます。",
+    "title": "魔導エンチャント台 独自UI＆家Lv制限・モブドロップ解放・G重ね掛け課金（v0.3.17）",
+    "message": "エンチャント台を右クリックで専用オリジナルUIが起動！家Lv.1〜Lv.6に応じた全24種エンチャント解放制限、モブドロップ固有3D刻印アイテムによる永続アンロック、経験値不要のゴールド決済＆重ね掛け高倍率システムを追加しました。",
     "updatedAt": "2026-12-04"
   },
   "managedDirectories": [
