@@ -1,14 +1,14 @@
 {
   "packName": "OVERGEAR FRONTIER",
-  "packVersion": "0.3.17",
+  "packVersion": "0.3.18",
   "minecraftVersion": "1.21.4",
   "modLoader": "fabric",
   "fabricLoaderVersion": "0.16.10",
   "serverAddress": "localhost:25565",
   "baseDownloadUrl": "https://raw.githubusercontent.com/takuma2005/overgear-frontier-pack/main/files",
   "announcement": {
-    "title": "全8種独立3D防具＆装着・手持ち完全一致化（v0.3.17）",
-    "message": "全8シリーズの3D防具を固有シルエット＆512pxテクスチャ・発光付きで完全差別化し、装着時と手持ち・インベントリ・ドロップ時の見た目を100%同一の立体3Dモデルへ統一しました！",
+    "title": "独自カスタムエンチャント12種＆専用3D刻印（v0.3.18）",
+    "message": "戦闘・採掘・移動を革新するオリジナル新エンチャント12種（鉱脈一括採掘・灼熱精錬・ブラッドドレイン・スカイステップ・天雷撃・爆裂矢・処刑人の一撃・イージス反撃・グラビティウェル・ソウルリーパー等）と専用3D解放アイテムを追加！バニラエンチャントはエンチャントの本ドロップへ統一しました。",
     "updatedAt": "2026-12-04"
   },
   "managedDirectories": [
