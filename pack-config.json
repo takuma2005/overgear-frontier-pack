@@ -7,8 +7,8 @@
   "serverAddress": "localhost:25565",
   "baseDownloadUrl": "https://raw.githubusercontent.com/takuma2005/overgear-frontier-pack/main/files",
   "announcement": {
-    "title": "3D弓の1人称引き絞り向きを実機rotationXYZ基準へ完全修正（v0.3.16）",
-    "message": "Minecraft 1.21.4実機のTransformation.apply (rotationXYZ) および HeldItemRenderer の弓姿勢回転に合わせて全3D弓の1人称待機・引き絞り角度を修正し、正面照準方向へ真っ直ぐ構えるようにしました！",
+    "title": "最新アップデート（v0.3.16）",
+    "message": "弓を構えたときの見た目を調整し、狙った方向へ真っ直ぐ構えられるようになりました！\n「プレイ」ボタンを押すと自動で最新バージョンに更新されます。",
     "updatedAt": "2026-12-04"
   },
   "managedDirectories": [
